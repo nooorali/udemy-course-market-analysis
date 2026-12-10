@@ -49,6 +49,9 @@ The dataset contains historical course catalogue information covering four subje
 | Granularity | One record per course |
 | Data source | Route IT Training Center – Data Analysis Diploma |
 
+### Source Dataset
+
+[Download the Original Dataset](data/udemy_courses.csv)
 ### Main Dataset Attributes
 
 - Course ID and title
@@ -351,6 +354,14 @@ The following example demonstrates the dashboard filtered to Business Finance an
 
 The demonstration shows how slicers dynamically update the dashboard's KPIs and visualisations.
 
+### Excel Workbook
+
+[Download the Complete Excel Workbook](Udemy_Course_Analysis.xlsx)
+
+The workbook includes the cleaned dataset, data dictionary, data profiling, decision log, exploratory data analysis, business analysis, interactive dashboard, insights, and business recommendations.
+
+For the full interactive experience, download the workbook and open it in Microsoft Excel Desktop.
+
 ## 11. Limitations
 
 The following limitations should be considered when interpreting the results:
@@ -368,10 +379,16 @@ The following limitations should be considered when interpreting the results:
 
 ## 12. Repository Structure
 
+## 12. Repository Structure
+
 ```text
 udemy-course-market-analysis/
 │
 ├── README.md
+├── Udemy_Course_Analysis.xlsx
+│
+├── data/
+│   └── udemy_courses.csv
 │
 ├── images/
 │   ├── 01_dashboard_overview.png
