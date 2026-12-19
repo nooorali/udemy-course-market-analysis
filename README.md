@@ -379,8 +379,6 @@ The following limitations should be considered when interpreting the results:
 
 ## 12. Repository Structure
 
-## 12. Repository Structure
-
 ```text
 udemy-course-market-analysis/
 │
